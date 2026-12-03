@@ -1,0 +1,33 @@
+text,category
+Where is my order? It has not arrived yet.,delivery
+My package is delayed and tracking has not changed.,delivery
+I need an update on my shipment.,delivery
+The courier has not delivered my parcel.,delivery
+My order was supposed to arrive yesterday.,delivery
+Can you check the delivery status of my order?,delivery
+The tracking number says in transit for a week.,delivery
+I received a message that delivery failed.,delivery
+Please cancel my order and refund my money.,refund
+I want to return this product and get a refund.,refund
+The item arrived damaged. I need my money back.,refund
+How long does a refund take?,refund
+I was charged but I want to cancel the purchase.,refund
+Please tell me the return and refund process.,refund
+I received the wrong item and want a replacement or refund.,refund
+My refund has not reached my bank account.,refund
+I was charged twice for the same order.,billing
+My payment failed but money was deducted.,billing
+Please send me an invoice for my purchase.,billing
+I do not understand this extra charge on my bill.,billing
+Can I change the payment method?,billing
+The discount code is not working at checkout.,billing
+I need help updating my billing details.,billing
+Why was my card declined?,billing
+The app keeps crashing when I open it.,technical_support
+I cannot log in to my account.,technical_support
+I forgot my password and cannot reset it.,technical_support
+The website shows an error when I submit the form.,technical_support
+My account page is not loading.,technical_support
+I am unable to upload a document.,technical_support
+The mobile app is very slow today.,technical_support
+I am not receiving the verification code.,technical_support
